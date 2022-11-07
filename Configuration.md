@@ -17,7 +17,7 @@ Once the plugin has completed the above two steps, you should also notice that a
 
 For the security system tile to have any meaningful function you must add zones with sensors on your panel(s) to your config.json file in Homebridge.
 
-# Plugin and Zone Settings Example for config.json:
+# Plugin and Zone Settings Example for config.json
 The best way to generate an error-free config.json is by installing and using the [Config UI X Plugin](https://github.com/oznu/homebridge-config-ui-x#readme) for Homebridge. The Konnected Homebridge plugin binds to the Config UI X configuration GUI which makes setting up the zones a trivial process.
 
 For those without Config UI X, or are running this on HOOBS < 4.0, please see the following example configuration for this plugin:
