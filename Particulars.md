@@ -1,4 +1,4 @@
-# Security System Modes:
+# Security System Modes
 
 There are four main states for most traditional alarm systems (thanks to @ShaunBennett for nicely writing out their suggested purpose):
 1. **Home/Stay:** You might want to freely roam your house while the perimeter is secure, yet be alerted when smoke/water/CO sensors detect problems or front/side doors/gates are opened unexpectedly.
@@ -10,7 +10,7 @@ That being said, HomeKit has the ability to programmatically hide both the Home/
 
 If you don't want a Night mode for the security system, remove the Night mode from the triggerable mode setting for all sensors and switches; the same goes for the Home/Stay mode as well.
 
-# Triggering Beeper, Siren, and Strobe Actuators:
+# Triggering Beeper, Siren, and Strobe Actuators
 
 The Konnected Homebridge plugin affords some automatic conveniences when actuating Beepers, Sirens and Strobe zones. This means that if you wish to have any of these types of devices working in your security system, they must be specifically set in the zone to be a "beeper", "siren", or "strobe".
 
