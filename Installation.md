@@ -1,4 +1,4 @@
-For starters you need to have some experience installing packages with NodeJS on your system, to make sure you're up to speed follow the [Homebridge Wiki](https://github.com/homebridge/homebridge/wiki).
+For starters you need to have some experience installing Homebridge on your system, to make sure you're up to speed follow the [Homebridge Wiki](https://github.com/homebridge/homebridge/wiki).
 
 ## If you've already installed Homebridge
 
