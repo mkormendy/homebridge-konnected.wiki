@@ -1,4 +1,4 @@
-# Starter Settings for config.json:
+# Starter Settings for config.json
 The following two fields are required for the Konnected plugin to start.
 ```json
 {
@@ -7,7 +7,7 @@ The following two fields are required for the Konnected plugin to start.
 }
 ```
 
-# What to Expect:
+# What to Expect
 
 After loading this plugin **for the first time**, it will attempt to discover the Konnected panel(s) on the same local network as Homebridge. Once discovered, the plugin will try to:
 1. adjust the Homebridge config.json file with details of the discovered panel(s), assigning a name, a unique identifier, the IP address, and port for each panel;
@@ -112,7 +112,7 @@ For those without Config UI X, or are running this on HOOBS < 4.0, please see th
 }
 ```
 
-# Configuration Field Explanations:
+# Configuration Field Explanations
 
 * **"platform"**: *(required)* Must always be "konnected" 
 * **"name"**: *(required)* Can be anything, it is the name that will appear in your Homebridge log.
