@@ -28,9 +28,11 @@ Also it's always good to restart the HomeKit app after changes made to the Homeb
 
 # Check the Forums & Repository Issues
 
-Before anything, please review the [Konnected Homebridge Forum](https://help.konnected.io/support/discussions/forums/32000043024) (deprecated) to see if there's already a similar issue reported where a solution has been proposed.
+Before anything, please review the ~~[Konnected Homebridge Forum](https://help.konnected.io/support/discussions/forums/32000043024)~~ (deprecated) [GitHub Homebridge Konnected Discussions Forum](https://github.com/mkormendy/homebridge-konnected/discussions) to see if there's already a similar issue reported where a solution has been proposed.
 
-You can also search the [repository issues](https://github.com/mkormendy/homebridge-konnected/issues) solutions as well. **Please be sure to not hijack another person's posted issue with your own issues with the plugin. Create a new issue for that please.**
+You can also search the [repository issues](https://github.com/mkormendy/homebridge-konnected/issues) solutions as well.
+
+**_Please don't not hijack another person's posted issue with your own issues with the plugin, INSTEAD [create a new issue](https://github.com/mkormendy/homebridge-konnected/issues/new?assignees=mkormendy&labels=bug&template=bug-report.md&title=)._**
 
 If you cannot resolve the issue based on any resolutions in the forums, please [create an issue](https://github.com/mkormendy/homebridge-konnected/issues/new/choose) on my personal GitHub repository with the following details:
 
