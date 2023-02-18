@@ -1,0 +1,1 @@
+Welcome to the Homebridge Konnected wiki!
